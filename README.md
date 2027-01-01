@@ -20,6 +20,11 @@ Anthropic's AI model, at the request of David Moser.
 The colours show similarity to the groups in the legend, not exact proportions. Different mixtures can have the same
 colour, for example farmers with steppe herders look similar to early Iran.
 
+As a check, we also searched for the extreme corners of the PCA cloud without using any group labels (archetypal analysis,
+not included here). Four corners gave early farmers, western hunter-gatherers, steppe people and East Asians, and a nearly
+identical movie. This is not entirely free of previous knowledge either, since many samples are dated by their
+archaeological context. So we kept the named groups, where the assumption is visible.
+
 ## Running it
 
 The data is expected in `../adna_retrieval_conversion`, see
